@@ -1,46 +1,42 @@
-Get Started with Firebase Remote Config
-=======================================
+# Google Mobile Ads Unity Plugin
 
-Thank you for installing the Firebase Remote Config Unity SDK. The
-[Remote Config guide](https://firebase.google.com/docs/remote-config/use-config-unity)
-provides instructions to configure a Unity project.
+[![openupm](https://img.shields.io/npm/v/com.google.ads.mobile?label=openupm&registry_uri=https://package.openupm.com)](https://openupm.com/packages/com.google.ads.mobile/)
+[![openupm](https://img.shields.io/badge/dynamic/json?color=brightgreen&label=downloads&query=%24.downloads&suffix=%2Fmonth&url=https%3A%2F%2Fpackage.openupm.com%2Fdownloads%2Fpoint%2Flast-month%2Fcom.google.ads.mobile)](https://openupm.com/packages/com.google.ads.mobile/)
 
-# Overview
+## Overview
+The Google Mobile Ads SDK is the latest generation in Google mobile advertising
+featuring refined ad formats and streamlined APIs for access to mobile ad
+networks and advertising solutions. The SDK enables mobile app developers to
+maximize their monetization in native mobile apps.
 
-You can use
-[Firebase Remote Config](https://firebase.google.com/products/remote-config/)
-to define parameters in your app and update their values in the cloud, allowing
-you to modify the appearance and behavior of your app without distributing an
-app update. The Remote Config library is used to store in-app default parameter
-values, fetch updated parameter values from the service, and control when
-fetched values are made available to your app.
+This repository contains the source code for the Google Mobile Ads Unity
+plugin. This plugin enables Unity developers to easily serve Google Mobile Ads
+on Android and iOS apps without having to write Java or Objective-C code.
+The plugin provides a C# interface for requesting ads that is used by C#
+scripts in your Unity project.
 
-# Using the Sample
+## Downloads
 
-This SDK is distributed with a sample project under the
-`Assets/Firebase/Sample/RemoteConfig` directory. To configure and run the
-sample, follow the instructions in
-`Assets/Firebase/Sample/RemoteConfig/readme.md`.
+Please import the plugin using
+[Unity Package Manager](https://developers.google.com/admob/unity/quick-start#import_the_mobile_ads_for_unity_plugin)
+or download the package from the
+[GitHub releases page](https://github.com/googleads/googleads-mobile-unity/releases).
 
-# Demos
+## Documentation
 
-[Mecha Hamster](https://github.com/google/mechahamster) is provided as a demo
-which showcases the integration of multiple Firebase features within a single
-game.  The source is available on
-[GitHub](https://github.com/google/mechahamster), and the live application
-is available for iOS on the
-[App Store](https://itunes.apple.com/us/app/mechahamster/id1286046770?mt=8&ign-mpt=uo%3D4)
-and for Android on the
-(Google Play Store)[https://play.google.com/store/apps/details?id=com.google.fpl.mechahamster&hl=en].
+For instructions on using the plugin, please refer to
+[this developer guide](https://developers.google.com/admob/unity/quick-start).
 
-# Links
+For a sample application demonstrating how to use Google Mobile Ads see [The HelloWorld Unity project](https://github.com/googleads/googleads-mobile-unity/tree/main/samples).
 
-* [Homepage](https://firebase.google.com/games/)
-* [Contact](https://firebase.google.com/support/contact/)
-* [Unity Quickstart Samples](https://github.com/firebase/quickstart-unity)
+## Suggesting improvements
 
-# Discussion
+To file bugs, make feature requests, or to suggest other improvements,
+please use [github's issue tracker](https://github.com/googleads/googleads-mobile-unity/issues).
 
-* [Stack overflow](https://stackoverflow.com/questions/tagged/firebase)
-* [Slack community](https://firebase-community.slack.com/)
-* [Google groups](https://groups.google.com/forum/#!forum/firebase-talk)
+Be sure to also join the developer community on
+[our forum](https://groups.google.com/forum/#!categories/google-admob-ads-sdk/game-engines).
+
+## License
+
+[Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html)
