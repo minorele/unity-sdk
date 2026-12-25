@@ -1,21 +1,20 @@
 {
-  "name": "com.google.firebase.remote-config",
+  "name": "com.google.firebase.messaging",
   "version": "13.10.0",
-  "displayName": "Firebase Remote Config",
+  "displayName": "Firebase Cloud Messaging",
   "keywords": [
     "Google",
     "Firebase",
-    "Remote",
-    "Config",
-    "Remote Config",
-    "vh-name:FirebaseRemoteConfig",
-    "vh-name:Firebase Remote Config"
+    "Cloud Messaging",
+    "Messaging",
+    "vh-name:FirebaseMessaging",
+    "vh-name:Firebase Cloud Messaging"
   ],
   "author": {
     "name": "Google LLC",
-    "url": "https://firebase.google.com/docs/remote-config/use-config-unity"
+    "url": "https://firebase.google.com/docs/cloud-messaging/unity/client"
   },
-  "description": "Customize your game on the fly.\n\nRemote Config lets you dynamically change the behavior and appearance of your game right from the Firebase console so you can deliver personalized experiences to players - without waiting for app store approval.",
+  "description": "Send targeted messages and notifications.\n\nCloud Messaging gives you a reliable and battery-efficient way to send messages and notifications across platforms. You can target your messages to certain segments of players and customize them to suit your game's brand. You can also gauge their effectiveness with statistics like click rate, open rate, and the downstream effect on conversions.",
   "unity": "2020.1",
   "dependencies": {
     "com.google.firebase.app": "13.10.0"

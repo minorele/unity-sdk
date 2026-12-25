@@ -1,26 +1,24 @@
-Get Started with Firebase Remote Config
-=======================================
+Get Started with Firebase Cloud Messaging
+=========================================
 
-Thank you for installing the Firebase Remote Config Unity SDK. The
-[Remote Config guide](https://firebase.google.com/docs/remote-config/use-config-unity)
+Thank you for installing the Firebase Cloud Messaging Unity SDK. The
+[Cloud Messaging guide](https://firebase.google.com/docs/cloud-messaging/unity/client)
 provides instructions to configure a Unity project.
 
 # Overview
 
 You can use
-[Firebase Remote Config](https://firebase.google.com/products/remote-config/)
-to define parameters in your app and update their values in the cloud, allowing
-you to modify the appearance and behavior of your app without distributing an
-app update. The Remote Config library is used to store in-app default parameter
-values, fetch updated parameter values from the service, and control when
-fetched values are made available to your app.
+[Firebase Cloud Messaging](https://firebase.google.com/products/cloud-messaging/)
+to push notifications and data messages to iOS and Android clients.
+The [Firebase console](https://console.firebase.google.com) provides an
+interface for sending notifications to devices via a range of targeting
+parameters like audiences defined in Google Analytics.
 
 # Using the Sample
 
 This SDK is distributed with a sample project under the
-`Assets/Firebase/Sample/RemoteConfig` directory. To configure and run the
-sample, follow the instructions in
-`Assets/Firebase/Sample/RemoteConfig/readme.md`.
+`Assets/Firebase/Sample/Messaging` directory. To configure and run the sample,
+follow the instructions in `Assets/Firebase/Sample/Messaging/readme.md`.
 
 # Demos
 
